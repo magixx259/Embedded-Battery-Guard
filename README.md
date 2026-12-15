@@ -1,4 +1,8 @@
+<img src=".github/cover.png" width="100%" alt="Embedded-Battery-Guard">
+
 # Embedded Battery Guard · 电池欠压状态机
+
+[![Host tests](https://github.com/magixx259/Embedded-Battery-Guard/actions/workflows/test.yml/badge.svg)](https://github.com/magixx259/Embedded-Battery-Guard/actions/workflows/test.yml)　[接口定义](battery_guard.h) · [状态机](battery_guard.c) · [测试用例](test_battery_guard.c)
 
 A portable C11 state machine for voltage monitoring, fault latching and shutdown requests. Tested with synthetic inputs on a host computer.
 
@@ -43,3 +47,7 @@ flowchart LR
 ## 范围
 
 这里只验证了软件状态转换。示例配置供测试使用，未验证真实电池、传感器或断电执行器。模块不驱动硬件，不能代替 BMS。开发和文档整理使用了 AI 辅助。
+
+---
+
+[← magixx259 · 更多嵌入式项目](https://github.com/magixx259)
