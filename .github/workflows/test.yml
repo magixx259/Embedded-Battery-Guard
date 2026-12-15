@@ -1,0 +1,13 @@
+name: Host tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: gcc -std=c11 -Wall -Wextra -Werror battery_guard.c test_battery_guard.c -o guard-test && ./guard-test
